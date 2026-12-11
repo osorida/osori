@@ -1,0 +1,82 @@
+{
+  "name": "ai스카파트너스",
+  "subtitle": "이창미 컨트롤 타워",
+  "generatedAt": "2026-12-11T21:10:00+09:00",
+  "generatedLabel": "2026-12-11 21:10",
+  "weather": {
+    "place": "전남 해남군 산이면",
+    "observedLabel": "2026-12-11 21:00 기준",
+    "temp": 8,
+    "feels": 3,
+    "condition": "대체로 흐림",
+    "humidity": 75,
+    "wind": "북풍 17km/h",
+    "forecast": [
+      { "label": "오늘", "date": "12/11", "cond": "흐림", "high": 10, "low": 7, "precip": 0 },
+      { "label": "내일", "date": "12/12", "cond": "구름 조금", "high": 9, "low": 4, "precip": 0 },
+      { "label": "모레", "date": "12/13", "cond": "이슬비", "high": 10, "low": 4, "precip": 80 }
+    ],
+    "sun": { "sunrise": "07:31", "sunset": "17:23" },
+    "air": {
+      "pm10": 35,
+      "pm25": 30,
+      "grade": "보통",
+      "station": "대불",
+      "observed": "20:00"
+    },
+    "attribution": {
+      "label": "\uF8FF Weather",
+      "url": "https://developer.apple.com/weatherkit/data-source-attribution/"
+    },
+    "airAttribution": {
+      "label": "AirKorea · 한국환경공단",
+      "url": "https://www.airkorea.or.kr/"
+    }
+  },
+  "deadlines": [
+    { "date": "2026-12-12", "title": "송천부녀회 정기예탁금 만기", "group": "부녀회", "note": "만기일 — 재예치·해지 여부 확인" },
+    { "date": "2026-12-18", "title": "소상공인시장진흥공단 성과조사 마감", "group": "사업", "note": "성과조사 제출" },
+    { "date": "2026-12-20", "title": "남도장터 2027 설 기획전 신청 마감", "group": "판매", "note": "신청 18:00까지 · 최종 가격 변경 12/31" }
+  ],
+  "events": [
+    { "date": "2026-12-11", "title": "해수다", "group": "모임", "icon": "🏊" },
+    { "date": "2026-12-12", "title": "방안나s결혼", "group": "경조사", "icon": "💐" },
+    { "date": "2026-12-20", "title": "식당봉사", "group": "봉사", "icon": "🍚" },
+    { "date": "2026-12-22", "title": "생일 축하합니다!", "group": "생일", "icon": "🎂" },
+    { "date": "2026-12-24", "title": "크리스마스 이브", "group": "기념일", "icon": "🎄" },
+    { "date": "2026-12-25", "title": "크리스마스", "group": "기념일", "icon": "🎁" },
+    { "date": "2026-12-31", "title": "섣달 그믐날", "group": "기념일", "icon": "🌙" },
+    { "date": "2027-01-01", "title": "새해첫날", "group": "기념일", "icon": "🌅" }
+  ],
+  "ledger": {
+    "title": "송천부녀회 장부 (2026년)",
+    "accounts": [
+      { "label": "보통예금", "amount": 4353885 },
+      { "label": "정기예탁금", "amount": 10886577 }
+    ],
+    "total": 15240462,
+    "note": "최근 확인 기준 잔액"
+  },
+  "bible": {
+    "ot": { "done": 2, "goal": 28, "percent": 7.1, "label": "구약 12월 2/28일 · 7.1%" },
+    "nt": { "done": 0, "goal": 52, "percent": 0, "label": "신약 0/52주" },
+    "plan": "구약은 저녁 1시간씩 28일 1독(연 12독), 신약은 1주 1독(월~일 매일 오전 1시간, 연 52독)"
+  },
+  "docs": [
+    { "name": "주문서", "desc": "밤호박주문 · 절임배추예약 · 영농일지", "icon": "📊", "type": "Google 시트", "url": "https://docs.google.com/spreadsheets/d/1Z_BCOoI9_HeyQiSCIEq05MtdxrpLWFVE/edit" },
+    { "name": "송천부녀회장부", "desc": "2026년 수입·지출과 잔액", "icon": "🧾", "type": "Google 시트", "url": "https://docs.google.com/spreadsheets/d/1-Q8s_g1IipEtKzpwsnewuu3WLJ51F_HUqjN2YORJnWE/edit" },
+    { "name": "성경통독_목표표", "desc": "신약 52독 · 구약 12독 기록", "icon": "📖", "type": "Google 시트", "url": "https://docs.google.com/spreadsheets/d/1Mj7oazkJFCfwZ4rIexok6qxP4_SHgSzGlEJ05fTVwB8/edit" },
+    { "name": "해수다 2026년 출석부", "desc": "회원 8명 출석 관리", "icon": "🗓️", "type": "Google 시트", "url": "https://docs.google.com/spreadsheets/d/1e3M8adYQeBYyFjjW--KgYburw2xVmv98VCiJ9IDQffc/edit" },
+    { "name": "망고컴퍼니 공급단가표", "desc": "납품 단가 확인", "icon": "🥭", "type": "Google 시트", "url": "https://docs.google.com/spreadsheets/d/1xEbOkcyLw3Vp3JusaCPLCw2JGPiHNvOBtZ2H8oMzonk/edit" },
+    { "name": "해남풍경 네이버 블로그", "desc": "농장 소식과 상품 이야기", "icon": "✍️", "type": "블로그", "url": "https://blog.naver.com/lee090501" }
+  ],
+  "farm": {
+    "products": ["미니밤호박 보우짱", "레드비트즙", "ABC주스60", "고구마", "절임배추"],
+    "channels": ["네이버 스마트스토어", "쿠팡", "카페24 자사몰", "그립", "해남미소", "남도장터", "롯데ON", "고향사랑e음", "판판대로"],
+    "notes": [
+      { "label": "아이디어스 입점", "text": "레드비트즙·ABC주스로 바로 입점 가능하다는 회신 — 답장 결정 대기", "state": "wait" },
+      { "label": "남도장터 2027 설 기획전", "text": "신청서 초안 준비 가능 · 신청 마감 12/20 18:00", "state": "todo" },
+      { "label": "정산", "text": "해남미소 · 지리산자연밥상 10월분 발행 완료, 땅끝첫마을분 남음", "state": "info" }
+    ]
+  }
+}
