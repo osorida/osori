@@ -1,28 +1,28 @@
 {
   "name": "ai스카파트너스",
   "subtitle": "이창미 컨트롤 타워",
-  "generatedAt": "2026-12-11T21:10:00+09:00",
-  "generatedLabel": "2026-12-11 21:10",
+  "generatedAt": "2026-12-12T07:35:00+09:00",
+  "generatedLabel": "2026-12-12 07:35",
   "weather": {
     "place": "전남 해남군 산이면",
-    "observedLabel": "2026-12-11 21:00 기준",
-    "temp": 8,
-    "feels": 3,
+    "observedLabel": "2026-12-12 07:35 기준",
+    "temp": 5,
+    "feels": 1,
     "condition": "대체로 흐림",
-    "humidity": 75,
+    "humidity": 77,
     "wind": "북풍 17km/h",
     "forecast": [
-      { "label": "오늘", "date": "12/11", "cond": "흐림", "high": 10, "low": 7, "precip": 0 },
-      { "label": "내일", "date": "12/12", "cond": "구름 조금", "high": 9, "low": 4, "precip": 0 },
-      { "label": "모레", "date": "12/13", "cond": "이슬비", "high": 10, "low": 4, "precip": 80 }
+      { "label": "오늘", "date": "12/12", "cond": "구름 조금", "high": 9, "low": 4, "precip": 0 },
+      { "label": "내일", "date": "12/13", "cond": "비 · 이슬비", "high": 10, "low": 5, "precip": 88 },
+      { "label": "모레", "date": "12/14", "cond": "비", "high": 11, "low": 6, "precip": 88 }
     ],
-    "sun": { "sunrise": "07:31", "sunset": "17:23" },
+    "sun": { "sunrise": "07:31", "sunset": "17:24" },
     "air": {
-      "pm10": 35,
-      "pm25": 30,
+      "pm10": 24,
+      "pm25": 24,
       "grade": "보통",
       "station": "대불",
-      "observed": "20:00"
+      "observed": "07:00"
     },
     "attribution": {
       "label": "\uF8FF Weather",
@@ -39,7 +39,6 @@
     { "date": "2026-12-20", "title": "남도장터 2027 설 기획전 신청 마감", "group": "판매", "note": "신청 18:00까지 · 최종 가격 변경 12/31" }
   ],
   "events": [
-    { "date": "2026-12-11", "title": "해수다", "group": "모임", "icon": "🏊" },
     { "date": "2026-12-12", "title": "방안나s결혼", "group": "경조사", "icon": "💐" },
     { "date": "2026-12-20", "title": "식당봉사", "group": "봉사", "icon": "🍚" },
     { "date": "2026-12-22", "title": "생일 축하합니다!", "group": "생일", "icon": "🎂" },
